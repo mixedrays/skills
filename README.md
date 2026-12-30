@@ -1,5 +1,7 @@
 # Skills
 
+[![skills.sh](https://skills.sh/b/mixedrays/skills)](https://skills.sh/mixedrays/skills)
+
 Skills for coding agents. They work in any project, and with any agent that [`npx skills`](https://github.com/vercel-labs/skills) supports, including Claude Code, Codex and Cursor.
 
 ## Install
