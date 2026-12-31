@@ -49,6 +49,10 @@ The skill includes this `contributing/` folder as [an example](skills/engineerin
 
 To use it, ask your agent for something like "split our contributing docs into modules". The agent also picks it up when it edits docs that already work this way.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 [MIT](LICENSE)
