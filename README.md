@@ -49,6 +49,20 @@ The skill includes this `contributing/` folder as [an example](skills/engineerin
 
 To use it, ask your agent for something like "split our contributing docs into modules". The agent also picks it up when it edits docs that already work this way.
 
+### [pr](skills/engineering/pr/SKILL.md)
+
+A template for pull request bodies that are fast to review. It has three parts:
+
+- **Summary:** the smallest diagram, diff sketch or tree that shows the change.
+- **Evidence:** what happened before the change, and what happens now.
+- **Merge danger:** how hard the change is to undo, and what it could break.
+
+To use it, ask your agent to write a pull request body. The visuals in the summary come from Dex Horthy's `show-me` skill ([credits](skills/engineering/pr/CREDITS.md)).
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 [MIT](LICENSE)
