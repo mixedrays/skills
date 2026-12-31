@@ -25,7 +25,7 @@ Any Markdown that suits the topic.
 
 - **One topic per file:** one thing, concept, flow or set of rules. The file name is the topic, in kebab-case, without its folder's name: `tests/unit.md`, not `tests/unit-tests.md`.
 - **Front matter has a `description`,** on one line. It tells a reader of the index whether to open the file.
-- **Front matter can be extended.** `description` is the only field for now. Add another when a reader or a tool needs it, with the same name and meaning in every file, and keep any field you don't recognize.
+- **Front matter can be extended.** `description` is the only field every file has. Add another when a reader or a tool needs it, with the same name and meaning in every file, and keep any field you don't recognize.
 - **The body is free-form.** Use whatever Markdown makes the topic clear.
 
 ## Folders
@@ -36,7 +36,7 @@ Any Markdown that suits the topic.
 
 Split a file when any of these is true:
 
-- It passes 150 lines or 1,000 words. This is a soft limit, and words matter as much as lines, since a paragraph is one line.
+- It passes the soft limit: 150 lines or 1,000 words, unless the root index sets its own. Words matter as much as lines, since a paragraph is one line.
 - It covers two topics.
 - Another file needs only a part of it.
 
@@ -44,6 +44,18 @@ Otherwise leave it whole: one page is easier to read than a folder of fragments.
 
 - **To split a whole file,** such as `tests.md`, make a `tests/` folder, give each topic its own file there, add the `README.md`, and update the links to the old path.
 - **To take one part out,** put it in a new file beside the old one. In the example, `comments.md` sits beside `code.md`, because `pull-requests.md` needs those rules too.
+
+To change the soft limit, set `max-lines`, `max-words` or both in the front matter of the root index, the `README.md` at the top of the docs folder:
+
+```md
+---
+description: Everything you need to work on the app
+max-lines: 200
+max-words: 1500
+---
+```
+
+They apply to every file in the folder and its subfolders, and a field you leave out keeps its default. Set them only in the root index, and only when the defaults don't suit the repo.
 
 ## Links
 
